@@ -1,0 +1,8 @@
+/* we load Tailwind from CDN, so no directives needed */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
